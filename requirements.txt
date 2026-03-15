@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+langgraph
+openai
+supabase
+sentence-transformers
+transformers
+torch
+pydantic
